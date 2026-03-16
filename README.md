@@ -1,7 +1,7 @@
 # V-Bridge: Bridging Video Generative Priors to Versatile Few-shot Image Restoration
 
 <p align="center">
-  📄 <a href="https://arxiv.org" target="_blank">Paper</a> &nbsp; | &nbsp;
+  📄 <a href="https://arxiv.org/pdf/2603.13089" target="_blank">Paper</a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/desimfj/V-Bridge" target="_blank">Model</a> &nbsp; | &nbsp;
 </p>
 
