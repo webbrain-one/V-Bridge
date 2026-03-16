@@ -3,6 +3,7 @@
 <p align="center">
   📄 <a href="https://arxiv.org/pdf/2603.13089" target="_blank">Paper</a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/desimfj/V-Bridge" target="_blank">Model</a> &nbsp; | &nbsp;
+  🌐 <a href="https://zhengsh123.github.io/V-Bridge/" target="_blank">Website</a> &nbsp; | &nbsp;
 </p>
 
 This repo contains the code for the paper V-Bridge: Bridging Video Generative Priors to Versatile Few-shot Image Restoration.
@@ -40,9 +41,14 @@ If interested in our work, please contact us at:
 
 ## Citation
 ```
-
+@article{zheng2026V-Bridge,
+  title={V-Bridge: Bridging Video Generative Priors to Versatile Few-shot Image Restoration},
+  author={Zheng, Shenghe and Jiang, Junpeng and Li, Wenbo},
+  journal={arXiv preprint arXiv:2603.13089},
+  year={2026}
+}
 ```
 
 ## Reference
 
-Thanks to the open-source project [VideoX-Fun](https://github.com/aigc-apps/VideoX-Fun).
+Thanks to the open-source projects [VideoX-Fun](https://github.com/aigc-apps/VideoX-Fun), [Wan-AI](https://huggingface.co/Wan-AI).
